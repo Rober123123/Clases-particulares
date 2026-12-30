@@ -1,0 +1,9 @@
+#programa que me permite calcular el precio final de un articulo, pidiendo por teclado el precio base y añadiendole el 16% de IVA
+
+
+input('precio base')
+IVA = 'precio base' * 0.16
+precio final = precio base + IVA
+
+print( 'el precio final es: ' , precio final)
+

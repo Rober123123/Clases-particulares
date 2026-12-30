@@ -1,0 +1,10 @@
+#programa que me pide multiplicando y multiplicador y me da el resultado
+multiplicando = x
+multiplicador = y
+
+input('x')
+input('y')
+
+resultado = multiplicando * multiplicador
+print('el resultado es:' , resultado)
+

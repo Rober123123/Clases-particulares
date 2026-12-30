@@ -1,0 +1,9 @@
+#programa que pide un numero y me da su cubo y su cuadrado.
+
+input('dame un numero')
+
+cubo = numero ** 3
+cuadrado = numero ** 2
+
+print('el cubo es:' , cubo)
+print('el cuadrado es:' , cuadrado)
